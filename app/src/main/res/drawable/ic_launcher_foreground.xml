@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shutter Button / Flash on top of camera -->
+    <path
+        android:fillColor="#52525B"
+        android:pathData="M34,34 h12 a3,3 0 0 1 3,3 v3 h-18 v-3 a3,3 0 0 1 3,-3 z" />
+
+    <!-- Camera Body with 3D frosted feel -->
+    <path
+        android:pathData="M24,42 h60 a8,8 0 0 1 8,8 v24 a8,8 0 0 1 -8,8 h-60 a8,8 0 0 1 -8,-8 v-24 a8,8 0 0 1 8,-8 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="24"
+                android:startY="42"
+                android:endX="92"
+                android:endY="82">
+                <item android:offset="0" android:color="#E4E4E7" />
+                <item android:offset="0.4" android:color="#F4F4F5" />
+                <item android:offset="1" android:color="#A1A1AA" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <!-- Camera Body glass edge/stroke -->
+    <path
+        android:strokeColor="#D4D4D8"
+        android:strokeWidth="1.5"
+        android:pathData="M24,42 h60 a8,8 0 0 1 8,8 v24 a8,8 0 0 1 -8,8 h-60 a8,8 0 0 1 -8,-8 v-24 a8,8 0 0 1 8,-8 z" />
+
+    <!-- Elegant pink details on camera body -->
+    <path
+        android:fillColor="#FF85A1"
+        android:pathData="M28,48 h4 v4 h-4 z" />
+    <path
+        android:fillColor="#FFB3C1"
+        android:pathData="M34,48 h4 v2 h-4 z" />
+
+    <!-- Camera Lens outer ring -->
+    <path
+        android:fillColor="#27272A"
+        android:pathData="M54,62 m-18,0 a18,18 0 1,1 36,0 a18,18 0 1,1 -36,0" />
+
+    <!-- Camera Lens glass gradient -->
+    <path
+        android:pathData="M54,62 m-14,0 a14,14 0 1,1 28,0 a14,14 0 1,1 -28,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="40"
+                android:startY="48"
+                android:endX="68"
+                android:endY="76">
+                <item android:offset="0" android:color="#FFB3C1" />
+                <item android:offset="0.5" android:color="#FF758F" />
+                <item android:offset="1" android:color="#3F3F46" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Camera Lens shine / highlights -->
+    <path
+        android:fillColor="#EAF4F4"
+        android:pathData="M54,62 m-8,0 a8,8 0 1,1 16,0 a8,8 0 1,1 -16,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,58 m-2.5,0 a2.5,2.5 0 1,1 5,0 a2.5,2.5 0 1,1 -5,0" />
+    <path
+        android:fillColor="#7F3F3F46"
+        android:pathData="M58,66 m-1.5,0 a1.5,1.5 0 1,1 3,0 a1.5,1.5 0 1,1 -3,0" />
+
+</vector>

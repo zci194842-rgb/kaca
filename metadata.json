@@ -1,0 +1,6 @@
+{
+  "name": "Somi Cam",
+  "description": "韩系粉灰自拍美颜滤镜相机。支持实时磨皮大眼瘦脸、多种浪漫滤镜调色、柔光自拍补光、以及一键分享至主流社交平台。精致的3D磨砂半透明质感，灵动简约动效。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
